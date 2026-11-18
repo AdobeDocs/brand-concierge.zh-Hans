@@ -8,9 +8,9 @@ doc-type: Tutorial
 duration: 269
 last-substantial-update: 2026-10-05
 jira: KT-22190
-source-git-commit: b1cb207b8624703baa0247f2b08c3f522ab4d0db
+source-git-commit: b1085e3d143bbfbf221c0a8269746be7a153a4d0
 workflow-type: tm+mt
-source-wordcount: '298'
+source-wordcount: '303'
 ht-degree: 0%
 ---
 
@@ -48,4 +48,4 @@ ht-degree: 0%
 * [技术设置和可选功能](technical-setup-and-optional-features.md)
 * [Brand Concierge上线核对清单播放列表](https://experienceleague.adobe.com/zh-hans/playlists/brand-concierge-go-live-checklist)
 
-有关文档，请参阅[Brand Concierge帮助](../documentation/overview.md)。
+有关文档，请参阅[上线清单](../documentation/go-live-checklist/go-live-checklist.md)和[Brand Concierge帮助](../documentation/overview.md)。

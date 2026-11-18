@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b1cb207b8624703baa0247f2b08c3f522ab4d0db
+source-git-commit: b1085e3d143bbfbf221c0a8269746be7a153a4d0
 workflow-type: tm+mt
-source-wordcount: '213'
+source-wordcount: '218'
 ht-degree: 0%
 ---
 
@@ -52,4 +52,4 @@ ht-degree: 0%
 * [您的上线前核对清单和推出计划](your-pre-go-live-checklist-and-rollout-plan.md)
 * [Brand Concierge上线核对清单播放列表](https://experienceleague.adobe.com/zh-hans/playlists/brand-concierge-go-live-checklist)
 
-有关文档，请参阅[Brand Concierge帮助](../documentation/overview.md)。
+有关文档，请参阅[上线清单](../documentation/go-live-checklist/go-live-checklist.md)和[Brand Concierge帮助](../documentation/overview.md)。
