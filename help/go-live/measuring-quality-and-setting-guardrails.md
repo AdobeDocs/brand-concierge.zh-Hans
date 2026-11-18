@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b1cb207b8624703baa0247f2b08c3f522ab4d0db
+source-git-commit: b1085e3d143bbfbf221c0a8269746be7a153a4d0
 workflow-type: tm+mt
-source-wordcount: '213'
+source-wordcount: '218'
 ht-degree: 0%
 ---
 
@@ -41,7 +41,7 @@ ht-degree: 0%
 * 为什么超出范围的示例很重要，以及门房如何拒绝它们
 * 使用人工智能生成的黄金集初稿并优化
 
->[!VIDEO](https://video.tv.adobe.com/v/3503950/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3503942/?learn=on)
 
 ## 相关教程
 
@@ -50,6 +50,6 @@ ht-degree: 0%
 * [准备内容和访客历程](content-and-journey.md)
 * [技术设置和可选功能](technical-setup-and-optional-features.md)
 * [您的上线前核对清单和推出计划](your-pre-go-live-checklist-and-rollout-plan.md)
-* [Brand Concierge上线核对清单播放列表](https://experienceleague.adobe.com/zh-hans/playlists/brand-concierge-go-live-checklist)
+* [Brand Concierge上线核对清单播放列表](https://experienceleague.adobe.com/en/playlists/brand-concierge-go-live-checklist)
 
-有关文档，请参阅[Brand Concierge帮助](../documentation/overview.md)。
+有关文档，请参阅[上线清单](../documentation/go-live-checklist/go-live-checklist.md)和[Brand Concierge帮助](../documentation/overview.md)。

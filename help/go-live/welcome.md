@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b1cb207b8624703baa0247f2b08c3f522ab4d0db
+source-git-commit: b1085e3d143bbfbf221c0a8269746be7a153a4d0
 workflow-type: tm+mt
-source-wordcount: '197'
+source-wordcount: '202'
 ht-degree: 0%
 ---
 
@@ -39,7 +39,7 @@ ht-degree: 0%
 * 您提供的内容与Adobe团队配置的内容
 * 典型的6到9周时间线以及影响时间线的因素
 
->[!VIDEO](https://video.tv.adobe.com/v/3495877/?captions=chi_hans&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3495869/?learn=on)
 
 ## 相关教程
 
@@ -48,6 +48,6 @@ ht-degree: 0%
 * [测量质量和设置护栏](measuring-quality-and-setting-guardrails.md)
 * [技术设置和可选功能](technical-setup-and-optional-features.md)
 * [您的上线前核对清单和推出计划](your-pre-go-live-checklist-and-rollout-plan.md)
-* [Brand Concierge上线核对清单播放列表](https://experienceleague.adobe.com/zh-hans/playlists/brand-concierge-go-live-checklist)
+* [Brand Concierge上线核对清单播放列表](https://experienceleague.adobe.com/en/playlists/brand-concierge-go-live-checklist)
 
-有关文档，请参阅[Brand Concierge帮助](../documentation/overview.md)。
+有关文档，请参阅[上线清单](../documentation/go-live-checklist/go-live-checklist.md)和[Brand Concierge帮助](../documentation/overview.md)。
