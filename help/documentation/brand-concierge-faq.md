@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 91cbec8d6f4e4800e3bdc8c8f60bfe9ed168a963
+source-git-commit: 3b8de3b1e81e084333b7f6d2602494d13152780b
 workflow-type: tm+mt
-source-wordcount: '1981'
+source-wordcount: '2782'
 ht-degree: 1%
 ---
 # 常见问题
@@ -39,11 +39,15 @@ ht-degree: 1%
 
 ### 为何使用Brand Concierge？ 它能解决什么问题？
 
-更多研究发生在外部人工智能工具（例如ChatGPT、Gemini）上，而不是品牌网站上。 访客越来越想要“切入正题”，例如“告诉我X”、“我能做吗？” Brand Concierge可帮助您在网站上保留该对话：当访客登陆您的页面时（包括来自AI助手的），他们可以与接受过内容培训的助手继续对话。 您可以提供一致的品牌内体验，而不是在其他地方因笼统的答案而丢失。
+Adobe Brand Concierge是一个通用的对话平台，可帮助品牌商通过个性化的对话吸引买家，并引导他们从产品或服务发现到购买过程中的下一步。 它不要求购买者浏览多个页面并自行连接信息，而是允许他们描述自己的需求、探索各种选项并在对话中采取相关行动。
+
+Brand Concierge将您配置的知识源与通过配置的集成提供的对话上下文和客户数据相结合，以使体验与购买者相关。 访客可以根据自己的兴趣和要求提出问题、比较产品/服务并继续探索。 在配置了相应的技能和集成后，他们还可以通过本机Adobe Commerce MCP（模型上下文协议）集成将产品添加到购物车，通过标准集成完成表单，预约会议或与人类代表联系。
+
+您的团队可配置影响此体验的知识源、品牌表达、技能和集成。 Brand Concierge还会评估对话并建议更新，以帮助您的团队随着时间的推移改进对话。 其目标是通过将发现、决策和转化操作关联到一个一致的、与品牌一致的对话体验中，从而简化购买历程。
 
 ### Brand Concierge与聊天机器人有何不同？
 
-Brand Concierge与传统聊天机器人不同，它利用专门针对您组织的内容和客户数据进行培训的创作AI，而不是依赖脚本式回答或通用Web结果。 这使该助理能够根据个别客户行为提供个性化响应，深入集成您的Adobe工具和数据，不断从每次交互中学习，并准确解读客户意图，而不是进行基本的关键字匹配。
+Brand Concierge使用创新型人工智能从礼宾员配置的知识源中回答访客问题，而不是依赖固定的脚本式回答或通用Web结果。 有关配置用于回答问题的内容的信息，请参阅[创建和管理Brand Concierge的知识源](knowledge-sources/knowledge-sources.md)。
 
 ### 我能否将Brand Concierge同时用于B2C和B2B？
 
@@ -94,9 +98,13 @@ Brand Concierge可用于广泛的行业，包括零售和电子商务、旅游�
 
 ## 用户档案和个性化
 
+### 访客在页面之间移动时能否继续对话？
+
+通过粘性对话，访客可以跨同一域和会话中的各个页面继续进行Brand Concierge对话。 会话在非活动状态持续30分钟后结束，并且日历天的更改会启动新会话。 这种连续性不会跨域扩展，并且与较长期的对话记忆不同。 在依赖跨页面连续性之前，请确认您的部署启用了粘性对话。
+
 ### Concierge是否使用客户配置文件（例如Real-Time CDP）来定制响应？ 如果访客正在旅程中呢？
 
-在当前范围内，礼宾服务侧重于匿名访客：它从对话和您的知识库（网站和目录）中回答，而不是从Real-Time CDP中的身份或旅程状态的实时查找中回答。 路线图功能包括领导力培养、移交给销售和重新定位，这将与已知的用户档案和历程背景更加一致。 根据“此访客是否有个人资料？”定制响应 或“他们在旅程中的位置？” 是未来的增强功能。 目前，匿名访客的体验是一致的。
+Brand Concierge可使用通过配置的集成提供的对话上下文和客户数据对响应进行个性化设置。 其中包括通过与Adobe Real-Time Customer Data Platform (Real-Time CDP)的本机集成来查找用户档案和进行个性化。 可用的客户数据取决于为部署配置的集成。 当前不支持历程状态感知响应。
 
 ## 转出和时间线
 
@@ -105,6 +113,22 @@ Brand Concierge可用于广泛的行业，包括零售和电子商务、旅游�
 通过并行工作和积极协作，许多实施可在大约6-9周内上线。 一旦您的输入（URL、目录、品牌指南）准备就绪，即可快速开始暂存。 在协议和生产设置之后，您可以逐步进行质量调整和受控转出（例如，在大约一周的时间内，5%的转化率会扩展到100%）。
 
 ## 配置和控制
+
+### 添加网站URL是否包含每个链接页面和PDF？
+
+没有。 网站链接知识源可以抓取CSV文件或通过站点地图单独提供的URL。 它不会自动摄取所添加页面上的每个链接。 要包含与该页面关联的PDF，请同时提供PDF URL。 此范围适用于网站链接，而不适用于连接的AEM Content AI索引。 请参阅[创建网站链接知识源](knowledge-sources/knowledge-sources.md#create-a-website-links-knowledge-source)。
+
+### Brand Concierge是否会逐字重复已批准的常见问题解答？
+
+不一定。 Brand Concierge合成来自其配置的知识源的响应；包括常见问题解答提供信息，而不是固定响应脚本。 请勿将常见问题解答摄取或响应指令视为逐字表述的保证。 请参阅[创建和管理Brand Concierge的知识源](knowledge-sources/knowledge-sources.md)。
+
+### 我可以改进答案而不重新部署我的网站代码吗？
+
+是的。 在Composer中查看对话和反馈、识别缺少的源信息或说明空白，并保存相应的知识源或说明更改。 允许完成所需的源处理，然后在预览和评估集中测试保存的更改。 对于已上线的门房，请先在测试环境中验证，然后再将更改应用于生产。 这些保存的配置更改不需要重新部署网站代码；对Web客户端或集成代码的更改是分开的。 请参阅[使用对话和评估改进响应](concierge-management/concierge-management.md#improve-responses-using-conversations-and-evaluations)。
+
+### 网站搜索查询如何帮助改善我的礼宾？
+
+手动查看已取消识别的网站搜索查询，以确定访客需要的信息以及您内容中的差距。 Select代表查询作为评估问题，并根据您的知识来源提供预期答案。 使用结果优化源内容或说明并重新测试。 请参阅[使用对话和评估改进响应](concierge-management/concierge-management.md#improve-responses-using-conversations-and-evaluations)。
 
 ### 如何控制品牌声音？
 
@@ -203,6 +227,22 @@ Adobe的顾问在后台处理即时工程：
 
 ## 集成和技术
 
+### 为什么礼宾在编辑器预览中工作，但不显示在我的网站上？
+
+有效的编辑器预览不会替换部署表面配置。 添加并保存预期的域和路径规则，以便它们包含您正在测试的网站页面。 还要验证已安装的脚本和预期的数据流配置。 仅成功的HTTP响应并不能确定已为该页面选择接待。 请参阅[配置表面](deployment/deployment.md#configure-the-surface)和[验证部署](deployment/deployment.md#verify-the-deployment)。
+
+### 如何评估脚本加载及其对网站的影响？
+
+测量具有和不具有Brand Concierge Web SDK和Web客户端的代表性页面，包括首次访问和重复访问。 比较传输的脚本字节、页面响应以及打开礼宾到其就绪状态所需的时间。 如果评估在空闲时段期间或首次交互时的加载，则会在访客打开礼宾时根据额外的等待来权衡页面响应性。 保留所记录的脚本、配置和初始化顺序；请勿采用固定的捆绑包大小、延迟或延迟设置。 请参阅[Web SDK和Web客户端安装](developer-customization-guide.md#installation)。
+
+### 本机Commerce集成是否需要导出目录？
+
+没有。 本机Adobe Commerce发现路径使用目录服务，并通过Commerce MCP进行实时搜索。 当技能调用集成时，它会通过连接的Commerce服务查找信息，而不是使用目录导出/导入工作流。 配置相关的Commerce连接，并将其附加到需要目录访问权限的技能。 返回的信息反映了通过这些服务可用的数据，包括其索引和更新处理；实时查找并不保证上游更改可用。 请参阅[配置集成](concierge-management/concierge-management.md#configure-integrations)。
+
+### Brand Concierge是否可以执行特定于业务的交易？
+
+特定于业务的操作取决于门房可使用的集成和后端功能。 如果无法通过现有集成获得所需的服务，则需要工程部门帮助才能通过API、MCP或代理集成（如A2A）来连接该服务。 配置相关技能以使用该集成。 仅添加取消或退款指令不会创建后端功能或建立该交易的本机支持。 查看[功能和限制](skills-and-integrations.md#capabilities-and-limits-the-self-serve-boundary)。
+
 ### Brand Concierge能否在我的内容和数据上用作检索增强生成(RAG)系统？
 
 是的。 Brand Concierge会根据它摄取的知识构建RAG层。 当从URL或站点地图创建知识源时，Brand Concierge会清除内容并在后台从中构建矢量数据库。
@@ -214,9 +254,9 @@ Adobe的顾问在后台处理即时工程：
 | 集成选项 | 功能 |
 |-------------------|--------------|
 | **独立** | 使用您的产品目录和内容 |
-| 使用Adobe Experience Platform **&#x200B;**&#x200B;| 统一客户配置文件<br>高级个性化<br>跨渠道一致性 |
-| 使用Adobe Commerce **&#x200B;**&#x200B;| 实时库存<br>订单历史记录<br>购物车集成 |
-| 使用Adobe Experience Manager **&#x200B;**&#x200B;| 内容管理<br>动态更新<br>多站点支持 |
+| 使用Adobe Experience Platform **** | 统一客户配置文件<br>高级个性化<br>跨渠道一致性 |
+| 使用Adobe Commerce **** | 实时库存<br>订单历史记录<br>购物车集成 |
+| 使用Adobe Experience Manager **** | 内容管理<br>动态更新<br>多站点支持 |
 
 ### Adobe Commerce集成如何工作，是否支持将Commerce作为PaaS？
 
@@ -224,7 +264,7 @@ Brand Concierge通过Adobe Commerce MCP（模型上下文协议）连接到Adobe
 
 ### Brand Concierge是否支持在目录浏览和推荐之外进行购物？
 
-如今，Brand Concierge支持产品发现。 计划在将来增强更深入的商务操作，例如将商品添加到购物车或结账。
+Brand Concierge支持产品发现，并通过本机Adobe Commerce MCP（模型上下文协议）集成将产品添加到购物车。 必须为部署配置相关技能和Commerce MCP集成。 计划在将来的增强功能中进行结账。
 
 ### 如果我的网站不在Adobe上怎么办？
 
@@ -236,7 +276,7 @@ Brand Concierge可与任何平台配合使用。 JavaScript SDK可与任何网�
 
 ### 我可以支持多种语言吗？
 
-可以。 根据您的客户群为每个助理配置语言支持。 Brand Concierge会检测客户语言并做出相应响应。
+Brand Concierge支持10种文本响应语言：英语、西班牙语、法语、德语、意大利语、巴西葡萄牙语、简体中文、繁体中文、日语和韩语。 创建礼宾时，Select为响应语言。 此列表描述的是文本响应，而不是语音语言支持。 查看[多语言功能](../getting-started/multilingual-capabilities.md)。
 
 ### 我可以在自己的Analytics中跟踪来自Brand Concierge的自定义事件吗？
 
