@@ -4,7 +4,7 @@ description: 了解如何为Brand Concierge创建AEM Sites、网站链接和产�
 product_v2:
   - id: b6ee73fe-bdc6-47d9-99a2-80194514dd40
     internal-label: Brand Concierge
-source-git-commit: 79bc10f81631c3a1bc6a99f5c0aa63b4aade8e5e
+source-git-commit: c1f41fdeb2783cd45dbbffcddee5880464032315
 workflow-type: tm+mt
 source-wordcount: '984'
 ht-degree: 1%

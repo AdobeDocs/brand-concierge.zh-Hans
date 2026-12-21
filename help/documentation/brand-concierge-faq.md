@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 3b8de3b1e81e084333b7f6d2602494d13152780b
+source-git-commit: c1f41fdeb2783cd45dbbffcddee5880464032315
 workflow-type: tm+mt
 source-wordcount: '2782'
 ht-degree: 1%
@@ -116,7 +116,7 @@ Brand Concierge可使用通过配置的集成提供的对话上下文和客户�
 
 ### 添加网站URL是否包含每个链接页面和PDF？
 
-没有。 网站链接知识源可以抓取CSV文件或通过站点地图单独提供的URL。 它不会自动摄取所添加页面上的每个链接。 要包含与该页面关联的PDF，请同时提供PDF URL。 此范围适用于网站链接，而不适用于连接的AEM Content AI索引。 请参阅[创建网站链接知识源](knowledge-sources/knowledge-sources.md#create-a-website-links-knowledge-source)。
+没有。 网站链接知识源可以抓取CSV文件或通过站点地图分别提供的URL。 它不会自动摄取所添加页面上的每个链接。 要包含与该页面关联的PDF，请同时提供PDF URL。 此范围适用于网站链接，而不适用于连接的AEM Content AI索引。 请参阅[创建网站链接知识源](knowledge-sources/knowledge-sources.md#create-a-website-links-knowledge-source)。
 
 ### Brand Concierge是否会逐字重复已批准的常见问题解答？
 
@@ -254,9 +254,9 @@ Adobe的顾问在后台处理即时工程：
 | 集成选项 | 功能 |
 |-------------------|--------------|
 | **独立** | 使用您的产品目录和内容 |
-| 使用Adobe Experience Platform **&#x200B;**&#x200B;| 统一客户配置文件<br>高级个性化<br>跨渠道一致性 |
-| 使用Adobe Commerce **&#x200B;**&#x200B;| 实时库存<br>订单历史记录<br>购物车集成 |
-| 使用Adobe Experience Manager **&#x200B;**&#x200B;| 内容管理<br>动态更新<br>多站点支持 |
+| 使用Adobe Experience Platform **** | 统一客户配置文件<br>高级个性化<br>跨渠道一致性 |
+| 使用Adobe Commerce **** | 实时库存<br>订单历史记录<br>购物车集成 |
+| 使用Adobe Experience Manager **** | 内容管理<br>动态更新<br>多站点支持 |
 
 ### Adobe Commerce集成如何工作，是否支持将Commerce作为PaaS？
 
